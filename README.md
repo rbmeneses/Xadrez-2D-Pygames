@@ -64,8 +64,8 @@ Clone o repositório:
 
 Bash
 
-git clone https://github.com/seu-usuario/seu-repositorio.git
-cd seu-repositorio
+git clone https://github.com/rbmeneses/Xadrez-2D-Pygames.git
+cd Xadrez-2D-Pygames
 Instale as dependências:
 A única dependência externa é a pygame. Instale-a usando pip:
 
